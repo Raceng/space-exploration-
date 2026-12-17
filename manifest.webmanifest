@@ -1,0 +1,12 @@
+{
+  "name": "Space Explorations — Made by Resham",
+  "short_name": "Space Explorations",
+  "description": "Fly anywhere in the real universe with NASA, ESA and ESO data. Learn, simulate, explore.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#070812",
+  "theme_color": "#070812",
+  "icons": [
+    { "src": "https://images-assets.nasa.gov/image/PIA23645/PIA23645~orig.jpg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}
